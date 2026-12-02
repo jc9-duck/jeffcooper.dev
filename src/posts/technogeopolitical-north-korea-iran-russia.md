@@ -10,7 +10,7 @@ Technogeopolitical: North Korea, Iran, Russia
 
 In this post, I address the technogeopolitical aspects of system architectures and security when dealing with countries that are under sanctions or have restrictions that limit or prevent business access to/from them.
 
-As a reminder, this is part of a “Technogeopolitical” series of posts, which focus on the technical implications of geopolitical situations, rather than political stances or positions. [Technogeopolitical Series](https://medium.com/@jeffcoop9/0-1267cb5d3a0a)
+As a reminder, this is part of a “Technogeopolitical” series of posts, which focus on the technical implications of geopolitical situations, rather than political stances or positions. [Technogeopolitical Series](https://medium.com/@jeffcoop9/technogeopolitial-1267cb5d3a0a)
 
 **Caveat**: The approaches described here address scenarios where the actual source or destination IP address is registered to a given country. There are situations these approaches do not cover — for instance, when an actor in one country routes their traffic through another country to mask their origin (e.g., using a VPN to connect from one country to a VPN server in another country). While blocking/limiting by country IP address does not eliminate all risks, it significantly reduces the attack surface and helps demonstrate regulatory and compliance controls.
 

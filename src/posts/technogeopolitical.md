@@ -1,11 +1,11 @@
 ---
-title: "0"
+title: "Technogeopolitical: Series Intro"
 date: 2024-10-05
 description: "If you’ve ever found yourself navigating complex system architecture across borders, this one’s for you."
 canonical_url: https://medium.com/@jeffcoop9/technogeopolitial-1267cb5d3a0a
 source: medium
 ---
-![0](/img/technogeopolitical/myafkxkveiqttu5yh9-jhw.jpeg)
+![Technogeopolitical: Series Intro](/img/technogeopolitical/myafkxkveiqttu5yh9-jhw.jpeg)
 
 If you’ve ever found yourself navigating complex system architecture across borders, this one’s for you.
 

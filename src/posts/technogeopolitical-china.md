@@ -1,11 +1,11 @@
 ---
-title: "0: China"
+title: "Technogeopolitical: China"
 date: 2024-10-05
 description: "Navigating Cloud Implementation in China: Technical Realities"
 canonical_url: https://medium.com/@jeffcoop9/the-technogeopolitial-challenges-of-integrating-a-system-into-or-out-of-china-cad7dcb253f4
 source: medium
 ---
-![0: China](/img/technogeopolitical-china/93pgf2qndjtydeomvspxeq.jpeg)
+![Technogeopolitical: China](/img/technogeopolitical-china/93pgf2qndjtydeomvspxeq.jpeg)
 
 Navigating Cloud Implementation in China: Technical Realities
 
