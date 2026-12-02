@@ -2,7 +2,7 @@ import rss from "@11ty/eleventy-plugin-rss";
 
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(rss);
-  eleventyConfig.addPassthroughCopy({ "src/css": "css", "src/CNAME": "CNAME" });
+  eleventyConfig.addPassthroughCopy({ "src/css": "css", "src/img": "img", "src/CNAME": "CNAME" });
   eleventyConfig.addCollection("posts", (api) =>
     api.getFilteredByGlob("src/posts/*.md").sort((a, b) => b.date - a.date)
   );

@@ -21,3 +21,8 @@ pre { overflow-x:auto; padding:1rem; border:1px solid var(--rule); }
 code { font-family:inherit; }
 img { max-width:100%; }
 blockquote { margin:1rem 0; padding-left:1rem; border-left:3px solid var(--rule); color:var(--muted); }
+iframe, embed { display:block; width:100%; border:1px solid var(--rule); }
+embed[type="application/pdf"] { height:32rem; }
+iframe { aspect-ratio:16/9; height:auto; }
+figure { margin:1.5rem 0; }
+figcaption { color:var(--muted); font-size:.875rem; }

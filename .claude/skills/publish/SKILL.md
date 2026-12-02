@@ -5,7 +5,7 @@ description: Publish a finished post to jeffcooper.dev. Takes pasted text or a f
 
 # Publish a post
 
-Input: the post body (pasted or a file path), plus optionally a title, date, and original URL.
+Input: the post body (pasted or a file path), plus optionally a title, date, original URL, and any images or PDFs.
 
 1. Determine `title` (ask only if it can't be inferred), `date` (default today, YYYY-MM-DD), and a kebab-case slug from the title.
 2. If the post was first published elsewhere, set `canonical_url` to that URL and `source` to `medium` or `linkedin`. Original posts omit both.
@@ -20,6 +20,13 @@ Input: the post body (pasted or a file path), plus optionally a title, date, and
    <body as markdown>
    ```
    Keep the body as the author wrote it. Don't rewrite content. Convert any HTML to markdown.
-4. Run `npm run build` to confirm it builds. Fix frontmatter problems if it fails.
-5. `git add src/posts/<slug>.md && git commit -m "post: <title>" && git push`.
-6. Report the expected URL: https://jeffcooper.dev/posts/<slug>/ (live in about a minute).
+4. Assets (images, PDFs, slide decks): copy each into `src/img/<slug>/` (kebab-case filenames) and reference as `/img/<slug>/<file>`.
+   - Images: `![descriptive alt text](/img/<slug>/<file>)`. Downscale anything wider than ~1600px or over ~500 KB.
+   - PDFs and decks: always add a link `[download the deck](/img/<slug>/<file>.pdf)`; optionally embed with `<embed src="/img/<slug>/<file>.pdf" type="application/pdf">`.
+   - `.pptx`/`.key`: convert to PDF first; browsers can't render them.
+   - Remote images (e.g. Medium CDN): download them into `src/img/<slug>/` and rewrite the URL so the site doesn't depend on the host.
+   - Third-party embeds (YouTube, SlideShare, Google Slides): paste the `<iframe>` only if the author asks; prefer a link or a local copy.
+   - Add the assets in the same commit as the post.
+5. Run `npm run build` to confirm it builds. Fix frontmatter problems if it fails.
+6. `git add src/posts/<slug>.md src/img/<slug> && git commit -m "post: <title>" && git push`.
+7. Report the expected URL: https://jeffcooper.dev/posts/<slug>/ (live in about a minute).
