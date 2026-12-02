@@ -5,4 +5,10 @@ permalink: /about/
 ---
 # About
 
-TODO: a few sentences.
+I'm Jeff, a security architect. I've spent 30+ years in technology across defense, healthcare and life sciences, and the tech industry. That has covered traditional on-prem, hybrid, and cloud environments, plus blockchain and AI, with security as the common thread.
+
+My writing runs from hands-on technical work to opinion pieces on surveillance capitalism and the politics of technology. Both come from the same place: building systems is never only a technical question.
+
+This site mirrors what I publish elsewhere, mainly LinkedIn, plus the occasional post that lives only here. Code for the examples is at [github.com/jc9-duck](https://github.com/jc9-duck).
+
+Views are my own. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/jeffreywcooper/).
