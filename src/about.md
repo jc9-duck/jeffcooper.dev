@@ -9,6 +9,16 @@ I'm Jeff, a security architect. I've spent 30+ years in technology across defens
 
 My writing runs from hands-on technical work to opinion pieces on surveillance capitalism and the politics of technology. Both come from the same place: building systems is never only a technical question.
 
+## Giving back
+
+I volunteer and mentor with [NPower](https://www.npower.org), which prepares young adults and veterans for careers in technology. I'm also starting with [The Knowledge House](https://www.theknowledgehouse.org), which prepares young people from underserved communities for tech careers.
+
+## Talks
+
+Recorded sessions and presentations: coming soon.
+
+## About this site
+
 This site mirrors what I publish elsewhere, mainly LinkedIn, plus the occasional post that lives only here. Code for the examples is at [github.com/jc9-duck](https://github.com/jc9-duck).
 
 Posts are a snapshot of what I thought and what was true on the date they were written. My views evolve and the technology changes, so check the date, and expect some older posts to be out of date.
