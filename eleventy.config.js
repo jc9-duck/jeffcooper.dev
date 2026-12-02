@@ -15,6 +15,8 @@ export default function (eleventyConfig) {
         '<a $1 target="_blank" rel="noopener noreferrer">')
     );
   });
+  eleventyConfig.addFilter("yearsOld", (d) =>
+    Math.floor((Date.now() - new Date(d)) / (365.25 * 24 * 3600 * 1000)));
   eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
   return { dir: { input: "src", output: "_site" } };
 }

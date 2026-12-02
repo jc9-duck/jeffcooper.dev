@@ -7,5 +7,8 @@ layout: base.njk
     <time datetime="{{ date | isoDate }}">{{ date | isoDate }}</time>
     {% if canonical_url %} · originally published on <a href="{{ canonical_url }}">{{ source or "the original site" }}</a>{% endif %}
   </p>
+  {% set years = date | yearsOld %}
+  {% if note %}<p class="note">{{ note }}</p>
+  {% elif years >= 2 %}<p class="note">Written {{ years }} years ago. Views and technology may have changed.</p>{% endif %}
   {{ content | safe }}
 </article>

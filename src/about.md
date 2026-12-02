@@ -11,4 +11,6 @@ My writing runs from hands-on technical work to opinion pieces on surveillance c
 
 This site mirrors what I publish elsewhere, mainly LinkedIn, plus the occasional post that lives only here. Code for the examples is at [github.com/jc9-duck](https://github.com/jc9-duck).
 
+Posts are a snapshot of what I thought and what was true on the date they were written. My views evolve and the technology changes, so check the date, and expect some older posts to be out of date.
+
 Views are my own. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/jeffreywcooper/).

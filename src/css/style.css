@@ -26,3 +26,4 @@ embed[type="application/pdf"] { height:32rem; }
 iframe { aspect-ratio:16/9; height:auto; }
 figure { margin:1.5rem 0; }
 figcaption { color:var(--muted); font-size:.875rem; }
+.note { color:var(--muted); font-size:.875rem; border-left:3px solid var(--rule); padding-left:.75rem; margin:1rem 0; }
