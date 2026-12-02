@@ -7,6 +7,7 @@ description: Publish a finished post to jeffcooper.dev. Takes pasted text or a f
 
 Input: the post body (pasted or a file path), plus optionally a title, date, original URL, and any images or PDFs.
 
+0. **Scope check.** This site is for technology-connected writing (security, cloud, AI, and technology's intersection with geopolitics, ethics, and surveillance capitalism). Pure op-eds with no technology angle (e.g. tariffs, healthcare, wages, criminal justice) stay off the site. If a post looks out of scope, say so and ask before publishing. Borderline posts that tie to technology are fine.
 1. Determine `title` (ask only if it can't be inferred), `date` (default today, YYYY-MM-DD), and a kebab-case slug from the title.
 2. If the post was first published elsewhere, set `canonical_url` to that URL and `source` to `medium` or `linkedin`. Original posts omit both.
 3. Write `src/posts/<slug>.md`:
