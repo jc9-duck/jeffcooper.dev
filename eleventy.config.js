@@ -19,8 +19,7 @@ export default function (eleventyConfig) {
     return content.replace(/<main[\s\S]*?<\/main>/, (m) =>
       newTab(m, /<a\s+(?![^>]*\btarget=)([^>]*\bhref="https?:[^>]*)>/g));
   });
-  eleventyConfig.addFilter("yearsOld", (d) =>
-    Math.floor((Date.now() - new Date(d)) / (365.25 * 24 * 3600 * 1000)));
+  eleventyConfig.addFilter("year", (d) => new Date(d).getUTCFullYear());
   eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
   return { dir: { input: "src", output: "_site" } };
 }
