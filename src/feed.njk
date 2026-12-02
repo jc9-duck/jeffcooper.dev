@@ -1,0 +1,22 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>jeffcooper.dev</title>
+  <link href="https://jeffcooper.dev/feed.xml" rel="self"/>
+  <link href="https://jeffcooper.dev/"/>
+  <updated>{{ collections.posts | getNewestCollectionItemDate | dateToRfc3339 }}</updated>
+  <id>https://jeffcooper.dev/</id>
+  <author><name>Jeff Cooper</name></author>
+  {%- for post in collections.posts | head(20) %}
+  <entry>
+    <title>{{ post.data.title | escape }}</title>
+    <link href="https://jeffcooper.dev{{ post.url }}"/>
+    <updated>{{ post.date | dateToRfc3339 }}</updated>
+    <id>https://jeffcooper.dev{{ post.url }}</id>
+    <content type="html">{{ post.templateContent | htmlToAbsoluteUrls("https://jeffcooper.dev" + post.url) | escape }}</content>
+  </entry>
+  {%- endfor %}
+</feed>

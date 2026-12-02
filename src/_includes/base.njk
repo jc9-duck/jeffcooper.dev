@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title }} · {% endif %}jeffcooper.dev</title>
+  <meta name="description" content="{{ description or 'Jeff Cooper — writing and notes.' }}">
+  {% if canonical_url %}<link rel="canonical" href="{{ canonical_url }}">{% endif %}
+  <link rel="alternate" type="application/atom+xml" href="/feed.xml" title="jeffcooper.dev">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <a href="/" class="brand">jeffcooper.dev</a>
+    <nav><a href="/posts/">posts</a> <a href="/about/">about</a> <a href="/feed.xml">rss</a></nav>
+  </header>
+  <main>{{ content | safe }}</main>
+  <footer>
+    <a href="https://github.com/jc9-duck">github</a> ·
+    <a href="https://www.linkedin.com/in/jeffreywcooper/">linkedin</a>
+  </footer>
+</body>
+</html>

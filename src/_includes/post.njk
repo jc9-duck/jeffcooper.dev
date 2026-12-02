@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+<article>
+  <h1>{{ title }}</h1>
+  <p class="meta">
+    <time datetime="{{ date | isoDate }}">{{ date | isoDate }}</time>
+    {% if canonical_url %} · originally published on <a href="{{ canonical_url }}">{{ source or "the original site" }}</a>{% endif %}
+  </p>
+  {{ content | safe }}
+</article>
