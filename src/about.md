@@ -17,7 +17,7 @@ I volunteer and mentor with [NPower](https://www.npower.org), which prepares you
 
 Recorded sessions and presentations:
 
-- **AI Bias: Recognizing & Acting, Responsibly**: a QS Passion 2 Profession webinar, 2026. [Watch the recording](https://qsiu.app.box.com/s/4x3gttf8woa0njpolhky3500kb28r19k)
+- **AI Bias: Recognizing & Acting, Responsibly**: a QS Passion 2 Profession webinar, 2026. [Watch the recording](https://qsiu.app.box.com/s/4x3gttf8woa0njpolhky3500kb28r19k) · [Slides](https://qsiu.app.box.com/s/rkvzegxd0roi0tfo331fru4rybfjt9ip)
 
 ## About this site
 
