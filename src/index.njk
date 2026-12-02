@@ -3,12 +3,30 @@ layout: base.njk
 ---
 <h1>Jeff Cooper</h1>
 <p>Security architect with 30+ years in technology, across defense, healthcare and life sciences, and the tech industry.</p>
-<p>I write about security in cloud, hybrid, and AI systems, and about where technology meets geopolitics and ethics.</p>
+<p>I write about security in cloud, hybrid, and AI systems, and about where technology meets geopolitics and ethics. I also volunteer and mentor with NPower and The Knowledge House.</p>
 <p><a href="https://github.com/jc9-duck">GitHub</a> · <a href="https://www.linkedin.com/in/jeffreywcooper/">LinkedIn</a></p>
-<h2>Latest</h2>
+
+<h2 id="blog">Latest blog posts</h2>
 <ul class="posts">
 {% for post in collections.posts | head(5) %}
   <li><time>{{ post.date | isoDate }}</time> <a href="{{ post.url }}">{{ post.data.title }}</a></li>
 {% endfor %}
 </ul>
-<p><a href="/posts/">all posts →</a></p>
+<p><a href="/posts/">all blog posts →</a></p>
+
+<h2 id="talks">Talks and media</h2>
+<ul>
+  <li><strong>AI Bias: Recognizing &amp; Acting, Responsibly</strong>: a QS Passion 2 Profession webinar, 2026. <a href="https://qsiu.app.box.com/s/4x3gttf8woa0njpolhky3500kb28r19k">Watch the recording</a> · <a href="https://qsiu.app.box.com/s/rkvzegxd0roi0tfo331fru4rybfjt9ip">Slides</a></li>
+</ul>
+
+<h2 id="about">About</h2>
+<p>I'm Jeff, a security architect. I've spent 30+ years in technology across defense, healthcare and life sciences, and the tech industry. That has covered traditional on-prem, hybrid, and cloud environments, plus blockchain and AI, with security as the common thread.</p>
+<p>My writing runs from hands-on technical work to opinion pieces on surveillance capitalism and the politics of technology. Both come from the same place: building systems is never only a technical question.</p>
+
+<h3>Giving back</h3>
+<p>I volunteer and mentor with <a href="https://www.npower.org">NPower</a>, which prepares young adults and veterans for careers in technology. I'm also starting with <a href="https://www.theknowledgehouse.org">The Knowledge House</a>, which prepares young people from underserved communities for tech careers.</p>
+
+<h3>About this site</h3>
+<p>This site mirrors what I publish elsewhere, mainly LinkedIn, plus the occasional post that lives only here. Code for the examples is at <a href="https://github.com/jc9-duck">github.com/jc9-duck</a>.</p>
+<p>Posts are a snapshot of what I thought and what was true on the date they were written. My views evolve and the technology changes, so check the date, and expect some older posts to be out of date.</p>
+<p>Views are my own. The best way to reach me is <a href="https://www.linkedin.com/in/jeffreywcooper/">LinkedIn</a>.</p>

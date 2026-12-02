@@ -10,10 +10,14 @@ export default function (eleventyConfig) {
   // Links inside a post open in a new tab so readers keep their place.
   eleventyConfig.addTransform("newTabLinks", function (content) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
-    return content.replace(/<article[\s\S]*?<\/article>/, (article) =>
-      article.replace(/<a\s+(?![^>]*\btarget=)([^>]*\bhref=[^>]*)>/g,
-        '<a $1 target="_blank" rel="noopener noreferrer">')
-    );
+    const newTab = (html, re) => html.replace(re,
+      '<a $1 target="_blank" rel="noopener noreferrer">');
+    // Posts: every link. Other pages: external links only.
+    if (/<article/.test(content))
+      return content.replace(/<article[\s\S]*?<\/article>/, (a) =>
+        newTab(a, /<a\s+(?![^>]*\btarget=)([^>]*\bhref=[^>]*)>/g));
+    return content.replace(/<main[\s\S]*?<\/main>/, (m) =>
+      newTab(m, /<a\s+(?![^>]*\btarget=)([^>]*\bhref="https?:[^>]*)>/g));
   });
   eleventyConfig.addFilter("yearsOld", (d) =>
     Math.floor((Date.now() - new Date(d)) / (365.25 * 24 * 3600 * 1000)));
