@@ -19,8 +19,6 @@ Recorded sessions and presentations:
 
 - **AI Bias: Recognizing & Acting, Responsibly**: a QS Passion 2 Profession webinar, 2026. [Watch the recording](https://qsiu.app.box.com/s/4x3gttf8woa0njpolhky3500kb28r19k)
 
-More coming soon.
-
 ## About this site
 
 This site mirrors what I publish elsewhere, mainly LinkedIn, plus the occasional post that lives only here. Code for the examples is at [github.com/jc9-duck](https://github.com/jc9-duck).
