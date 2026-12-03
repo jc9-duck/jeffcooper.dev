@@ -1,6 +1,7 @@
 ---
 title: "OSI - Connecting the Theory to the Practical"
 date: 2023-10-24
+tags: [architecture, learning]
 canonical_url: https://www.linkedin.com/pulse/osi-connecting-theory-practical-jeff-cooper-v9awf
 source: linkedin
 ---

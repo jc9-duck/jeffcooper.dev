@@ -1,6 +1,7 @@
 ---
 title: "The AI Paradigm: Implications for Employment, Innovation, and Socioeconomic Structures"
 date: 2025-01-10
+tags: [ai]
 canonical_url: https://www.linkedin.com/pulse/ai-paradigm-implications-employment-innovation-jeff-cooper-swwpc
 source: linkedin
 ---

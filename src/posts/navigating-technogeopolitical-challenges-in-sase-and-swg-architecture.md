@@ -1,6 +1,7 @@
 ---
 title: "Navigating Technogeopolitical Challenges in SASE and SWG Architecture"
 date: 2024-10-04
+tags: [technogeopolitical, security, architecture]
 canonical_url: https://www.linkedin.com/pulse/navigating-technogeopolitical-challenges-sase-swg-jeff-cooper-ddb7c
 source: linkedin
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Biochemistry. Algorithms. Surveillance Capitalism."
 date: 2026-02-21
+tags: [surveillance]
 canonical_url: https://www.linkedin.com/pulse/biochemistry-algorithms-surveillance-capitalism-jeff-cooper--cxigc
 source: linkedin
 ---

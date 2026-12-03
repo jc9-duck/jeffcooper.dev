@@ -1,6 +1,7 @@
 ---
 title: "\"It's Just a Company, Not the Government\" - About That..."
 date: 2026-03-28
+tags: [surveillance, technogeopolitical]
 canonical_url: https://www.linkedin.com/pulse/its-just-company-government-jeff-cooper-gvj9c
 source: linkedin
 ---

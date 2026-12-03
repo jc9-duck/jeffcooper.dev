@@ -1,6 +1,7 @@
 ---
 title: "What Your Browser Says Behind Your Back (Part 2)"
 date: 2025-07-31
+tags: [security, surveillance]
 canonical_url: https://www.linkedin.com/pulse/what-your-browser-says-behind-back-part-2-jeff-cooper-gqlzc
 source: linkedin
 ---

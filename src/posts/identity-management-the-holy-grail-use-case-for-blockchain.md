@@ -1,6 +1,7 @@
 ---
 title: "Identity Management, the Holy Grail use case for Blockchain"
 date: 2018-05-19
+tags: [blockchain, security]
 source: linkedin
 ---
 As I dig deeper into Identity Management (IdM), I see a number of shortcomings of existing IdM systems. Three major shortcomings I see are (1) verifying an actual identity at time of issuance is difficult (2) end users do not own their identity, and (3) I have multiple identities that do know "know about" each other.

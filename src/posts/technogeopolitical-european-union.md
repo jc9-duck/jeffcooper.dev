@@ -1,6 +1,7 @@
 ---
 title: "Technogeopolitical: European Union"
 date: 2024-10-11
+tags: [technogeopolitical]
 canonical_url: https://medium.com/@jeffcoop9/technogeopolitical-european-union-6f6f2e8eacad
 source: medium
 ---

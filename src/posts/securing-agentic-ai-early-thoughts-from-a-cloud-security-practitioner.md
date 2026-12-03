@@ -1,6 +1,7 @@
 ---
 title: "Securing Agentic AI: Early Thoughts from a Cloud Security Practitioner"
 date: 2025-08-26
+tags: [ai, security, cloud]
 canonical_url: https://www.linkedin.com/pulse/securing-agentic-ai-early-thoughts-from-cloud-jeff-cooper--s4x7c
 source: linkedin
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Layered Security in AWS: Lessons from a Secure Building"
 date: 2024-09-24
+tags: [security, cloud, architecture]
 canonical_url: https://www.linkedin.com/pulse/layered-security-aws-lessons-from-secure-building-jeff-cooper-hsdqc
 source: linkedin
 ---

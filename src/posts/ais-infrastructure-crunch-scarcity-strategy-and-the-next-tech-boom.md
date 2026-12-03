@@ -1,6 +1,7 @@
 ---
 title: "AI's Infrastructure Crunch: Scarcity, Strategy, and the Next Tech Boom"
 date: 2025-07-22
+tags: [ai, cloud]
 canonical_url: https://www.linkedin.com/pulse/ais-infrastructure-crunch-scarcity-strategy-next-tech-jeff-cooper-ukc9c
 source: linkedin
 ---

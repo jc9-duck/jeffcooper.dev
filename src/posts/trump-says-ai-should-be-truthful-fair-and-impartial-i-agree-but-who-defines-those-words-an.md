@@ -1,6 +1,7 @@
 ---
 title: "Trump says AI should be \"truthful, fair, and impartial.\" I agree. But who defines those words—and do we trust him (or Big Tech) to do it?"
 date: 2025-07-25
+tags: [ai, technogeopolitical]
 canonical_url: https://www.linkedin.com/pulse/trump-says-ai-should-truthful-fair-impartial-i-agree-who-jeff-cooper-usjoc
 source: linkedin
 ---

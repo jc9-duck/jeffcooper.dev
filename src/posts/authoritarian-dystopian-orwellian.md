@@ -1,6 +1,7 @@
 ---
 title: "Authoritarian. Dystopian. Orwellian"
 date: 2026-02-28
+tags: [surveillance]
 canonical_url: https://www.linkedin.com/pulse/authoritarian-dystopian-orwellian-jeff-cooper--mxlsc
 source: linkedin
 ---

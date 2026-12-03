@@ -1,6 +1,7 @@
 ---
 title: "GPU: A Scarce Resource in 2025"
 date: 2025-07-09
+tags: [ai]
 canonical_url: https://www.linkedin.com/pulse/gpu-scarce-resource-2025-jeff-cooper-2pbsc
 source: linkedin
 ---

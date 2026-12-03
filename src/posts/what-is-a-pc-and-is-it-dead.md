@@ -1,6 +1,7 @@
 ---
 title: "What is a PC...and is it Dead?"
 date: 2014-12-28
+tags: [architecture]
 canonical_url: https://www.linkedin.com/pulse/what-pcand-dead-jeff-cooper
 source: linkedin
 ---

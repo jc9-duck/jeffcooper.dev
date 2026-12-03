@@ -1,6 +1,7 @@
 ---
 title: "Beyond the GPU: Building the Ecosystem for AI"
 date: 2025-07-10
+tags: [ai, architecture]
 canonical_url: https://www.linkedin.com/pulse/beyond-gpu-building-ecosystem-ai-jeff-cooper-whnyc
 source: linkedin
 ---

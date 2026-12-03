@@ -1,6 +1,7 @@
 ---
 title: "Learning Hacks"
 date: 2019-04-17
+tags: [learning]
 canonical_url: https://www.linkedin.com/pulse/learning-hacks-jeff-cooper
 source: linkedin
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Trump Declares War on “Woke AI” — But Who Defines Truth, Fairness, and Impartiality?"
 date: 2025-07-24
+tags: [ai, technogeopolitical]
 canonical_url: https://www.linkedin.com/pulse/trump-declares-war-woke-ai-who-defines-truth-fairness-jeff-cooper-nyapf
 source: linkedin
 ---

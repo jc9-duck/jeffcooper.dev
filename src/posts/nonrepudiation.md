@@ -1,6 +1,7 @@
 ---
 title: "Nonrepudiation"
 date: 2024-10-16
+tags: [security]
 description: "Nonrepudiation: Don’t Be That Team With Shared Keys"
 canonical_url: https://medium.com/@jeffcoop9/nonrepudiation-e367d5ff9247
 source: medium

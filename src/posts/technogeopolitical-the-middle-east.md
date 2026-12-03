@@ -1,6 +1,7 @@
 ---
 title: "Technogeopolitical: The Middle East"
 date: 2024-10-06
+tags: [technogeopolitical]
 description: "Last week, I discussed the challenges of developing a global solution involving access to and from China. Today, I want to dive into the…"
 canonical_url: https://medium.com/@jeffcoop9/technogeopolitical-the-middle-east-5b32a598baf5
 source: medium

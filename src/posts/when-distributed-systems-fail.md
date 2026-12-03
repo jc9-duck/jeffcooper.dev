@@ -1,6 +1,7 @@
 ---
 title: "When Distributed Systems Fail"
 date: 2025-11-20
+tags: [cloud, architecture]
 canonical_url: https://www.linkedin.com/pulse/when-distributed-systems-fail-jeff-cooper--dj0qc
 source: linkedin
 ---

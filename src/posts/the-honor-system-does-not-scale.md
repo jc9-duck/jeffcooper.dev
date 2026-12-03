@@ -1,6 +1,7 @@
 ---
 title: "The Honor System Does Not Scale"
 date: 2024-07-30
+tags: [security, architecture]
 source: linkedin
 ---
 As part of an ongoing Zero Trust project, I reviewed a security change with colleagues this week. I explained the security and data benefits of Protocol A used by App 1 over Protocol B used by App 2. After a thorough discussion, “Joe” suggested he could make App 2 work like App 1. While Joe's effort is commendable, the reality is that the other 11,999 employees might not follow suit. Joe’s implicit question was, “Hey, don’t you trust me?” In a Zero Trust world, the answer is, “No.” This isn’t personal; it’s about the system not trusting anyone implicitly. The “Honor System” does not scale.

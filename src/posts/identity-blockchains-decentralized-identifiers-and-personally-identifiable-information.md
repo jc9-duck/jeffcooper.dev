@@ -1,6 +1,7 @@
 ---
 title: "Identity Blockchains - Decentralized Identifiers - and Personally Identifiable Information"
 date: 2018-11-10
+tags: [blockchain, security]
 source: linkedin
 ---
 Really quick post...

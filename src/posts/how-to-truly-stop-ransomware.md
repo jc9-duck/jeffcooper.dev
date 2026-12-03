@@ -1,6 +1,7 @@
 ---
 title: "How to Truly Stop Ransomware"
 date: 2024-06-26
+tags: [security]
 canonical_url: https://www.linkedin.com/pulse/how-truly-stop-ransomware-jeff-cooper-4mksc
 source: linkedin
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Surveillance Capitalism: Did It Catch Up to Them?"
 date: 2026-04-04
+tags: [surveillance]
 canonical_url: https://www.linkedin.com/pulse/surveillance-capitalism-did-catch-up-them-jeff-cooper-sn0lc
 source: linkedin
 ---

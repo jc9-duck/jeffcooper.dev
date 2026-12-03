@@ -1,6 +1,7 @@
 ---
 title: "Governing Innovation in the 21st Century"
 date: 2025-01-02
+tags: [technogeopolitical]
 canonical_url: https://medium.com/@jeffcoop9/governing-innovation-in-the-21st-century-b60cb088d17c
 source: medium
 ---

@@ -1,6 +1,7 @@
 ---
 title: "The Importance of Vendor-Agnostic Architecture in Cloud Computing"
 date: 2024-11-30
+tags: [cloud, architecture]
 description: "When designing a global, highly available cloud architecture, it’s crucial to adopt a vendor-agnostic approach. At its core, architecture…"
 canonical_url: https://medium.com/@jeffcoop9/the-importance-of-vendor-agnostic-architecture-in-cloud-computing-fc54c4b86711
 source: medium

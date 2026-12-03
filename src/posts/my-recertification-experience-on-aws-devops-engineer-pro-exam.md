@@ -1,6 +1,7 @@
 ---
 title: "My recertification experience on AWS DevOps Engineer Pro exam"
 date: 2026-01-15
+tags: [cloud, learning]
 canonical_url: https://www.linkedin.com/pulse/my-recertification-experience-aws-devops-engineer-pro-jeff-cooper--nhtec
 source: linkedin
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Expanded Multi-Cloud Complexity"
 date: 2025-10-23
+tags: [cloud, architecture]
 canonical_url: https://www.linkedin.com/pulse/expanded-multi-cloud-complexity-post-jeff-cooper--12kgc
 source: linkedin
 ---

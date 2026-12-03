@@ -20,6 +20,10 @@ export default function (eleventyConfig) {
       newTab(m, /<a\s+(?![^>]*\btarget=)([^>]*\bhref="https?:[^>]*)>/g));
   });
   eleventyConfig.addFilter("year", (d) => new Date(d).getUTCFullYear());
+  eleventyConfig.addFilter("tagList", (cols) =>
+    Object.entries(cols).filter(([k]) => !["all", "posts"].includes(k))
+      .map(([name, items]) => ({ name, count: items.length }))
+      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)));
   eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
   return { dir: { input: "src", output: "_site" } };
 }

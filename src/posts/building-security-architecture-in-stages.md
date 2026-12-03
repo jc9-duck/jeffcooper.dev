@@ -1,6 +1,7 @@
 ---
 title: "Building Security Architecture in Stages"
 date: 2024-12-12
+tags: [security, architecture]
 description: "Recently, I was discussing security architecture with a DevSecOps engineer who asked: “How can we implement a comprehensive security…"
 canonical_url: https://medium.com/@jeffcoop9/building-security-architecture-in-stages-d0c403fc73e3
 source: medium

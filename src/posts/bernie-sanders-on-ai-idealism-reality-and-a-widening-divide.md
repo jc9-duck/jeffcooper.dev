@@ -1,6 +1,7 @@
 ---
 title: "Bernie Sanders on AI: Idealism, Reality, and a Widening Divide"
 date: 2025-07-16
+tags: [ai, technogeopolitical]
 canonical_url: https://www.linkedin.com/pulse/bernie-sanders-ai-idealism-reality-widening-divide-jeff-cooper-ic3yc
 source: linkedin
 ---

@@ -1,6 +1,7 @@
 ---
 title: "Insights from 21 Lessons for the 21st Century"
 date: 2024-12-26
+tags: [technogeopolitical]
 description: "As part of my ongoing efforts to stay informed and deepen my understanding of the world, I make it a habit to read for at least 10 minutes…"
 canonical_url: https://medium.com/@jeffcoop9/the-power-of-consistent-reading-insights-from-21-lessons-for-the-21st-century-61775bae3bdc
 source: medium

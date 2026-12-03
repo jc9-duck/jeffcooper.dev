@@ -1,6 +1,7 @@
 ---
 title: "Applied Cryptography - brief review and thoughts"
 date: 2019-04-05
+tags: [security]
 canonical_url: https://www.linkedin.com/pulse/applied-cryptography-brief-review-thoughts-jeff-cooper
 source: linkedin
 ---

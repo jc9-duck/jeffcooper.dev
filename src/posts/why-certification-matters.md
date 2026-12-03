@@ -1,6 +1,7 @@
 ---
 title: "Why Certification Matters"
 date: 2024-10-12
+tags: [learning]
 description: "I recently completed my seventh AWS certification (credly). I often get asked why I dedicate so much time to earning certifications. The…"
 canonical_url: https://medium.com/@jeffcoop9/why-certification-matters-b69b3ec6ca7d
 source: medium

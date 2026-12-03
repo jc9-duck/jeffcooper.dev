@@ -1,6 +1,7 @@
 ---
 title: "The Miracle Problem — Why China Still Dazzles, Why America Feels Broken, and What Happens When Growth Stops"
 date: 2025-09-28
+tags: [technogeopolitical]
 canonical_url: https://www.linkedin.com/pulse/miracle-problem-why-china-still-dazzles-america-feels-jeff-cooper--vj35c
 source: linkedin
 ---

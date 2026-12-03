@@ -1,6 +1,7 @@
 ---
 title: "Technogeopolitical: Series Intro"
 date: 2024-10-05
+tags: [technogeopolitical]
 description: "If you’ve ever found yourself navigating complex system architecture across borders, this one’s for you."
 canonical_url: https://medium.com/@jeffcoop9/technogeopolitial-1267cb5d3a0a
 source: medium

@@ -1,6 +1,7 @@
 ---
 title: "The Day IoT Became a Household Topic"
 date: 2016-10-22
+tags: [security]
 canonical_url: https://www.linkedin.com/pulse/day-iot-became-household-topic-jeff-cooper
 source: linkedin
 ---

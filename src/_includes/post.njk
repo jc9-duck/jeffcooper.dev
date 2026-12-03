@@ -6,6 +6,7 @@ layout: base.njk
   <p class="meta">
     <time datetime="{{ date | isoDate }}">{{ date | isoDate }}</time>
     {% if canonical_url %} · originally published on <a href="{{ canonical_url }}">{{ source or "the original site" }}</a>{% endif %}
+    {% if tags %}<br>{% for t in tags %}<a class="tag" target="_self" href="/tags/{{ t | slugify }}/">{{ t }}</a>{% if not loop.last %} · {% endif %}{% endfor %}{% endif %}
   </p>
   {# Fixed cutoff, not relative to today: raise by hand when you want newer posts flagged. #}
   {% set postYear = date | year %}

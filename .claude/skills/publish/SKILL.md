@@ -15,11 +15,13 @@ Input: the post body (pasted or a file path), plus optionally a title, date, ori
    ---
    title: <title>
    date: <YYYY-MM-DD>
+   tags: [<1-3 from the list below>]
    canonical_url: <url>   # reposts only
    source: <medium|linkedin>  # reposts only
    ---
    <body as markdown>
    ```
+   Tags: choose 1–3 from the existing set only: security, cloud, ai, architecture, blockchain, surveillance, technogeopolitical, learning. Don't invent new tags; if nothing fits, ask. Check `ls _site/tags` or the blog page for the current set.
    Keep the body as the author wrote it. Don't rewrite content. Convert any HTML to markdown.
 4. Assets (images, PDFs, slide decks): copy each into `src/img/<slug>/` (kebab-case filenames) and reference as `/img/<slug>/<file>`.
    - Images: `![descriptive alt text](/img/<slug>/<file>)`. Downscale anything wider than ~1600px or over ~500 KB.
