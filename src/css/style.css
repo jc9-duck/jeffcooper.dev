@@ -30,4 +30,6 @@ figcaption { color:var(--muted); font-size:.875rem; }
 
 .tags .count { color: var(--muted, #888); font-size: .85em; }
 
-.posts .summary { color: var(--muted, #888); font-size: .9em; }
+.posts .summary { display:block; color:var(--muted); font-size:.9em; margin-top:.15rem; }
+ul.posts li > div { min-width:0; }
+ul.posts.featured li { margin:.9rem 0; }
