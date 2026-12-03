@@ -3,6 +3,7 @@ title: "Navigating Technogeopolitical Challenges in SASE and SWG Architecture"
 date: 2024-10-04
 tags: [technogeopolitical, security, architecture]
 featured: 9
+summary: "How routing traffic through another country affects the design of a global SASE or secure web gateway."
 canonical_url: https://www.linkedin.com/pulse/navigating-technogeopolitical-challenges-sase-swg-jeff-cooper-ddb7c
 source: linkedin
 ---

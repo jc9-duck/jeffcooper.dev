@@ -3,6 +3,7 @@ title: "Layered Security in AWS: Lessons from a Secure Building"
 date: 2024-09-24
 tags: [security, cloud, architecture]
 featured: 1
+summary: "Why IAM and resource policies work like layered locks on a building, and what a vendor's insecure product taught me about it."
 canonical_url: https://www.linkedin.com/pulse/layered-security-aws-lessons-from-secure-building-jeff-cooper-hsdqc
 source: linkedin
 ---

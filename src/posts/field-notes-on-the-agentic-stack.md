@@ -3,6 +3,7 @@ title: "Field Notes on the Agentic Stack"
 date: 2026-08-19
 tags: [ai, architecture]
 featured: 7
+summary: "A 14-part build log on coding agents, model routing, MCP and gateways, written from hands-on work."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7495854821221072896
 source: linkedin
 ---

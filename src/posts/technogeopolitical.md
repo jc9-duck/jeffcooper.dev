@@ -3,6 +3,7 @@ title: "Technogeopolitical: Series Intro"
 date: 2024-10-05
 tags: [technogeopolitical]
 featured: 8
+summary: "The technical decisions architects face when global systems meet national regulations and political constraints."
 description: "If you’ve ever found yourself navigating complex system architecture across borders, this one’s for you."
 canonical_url: https://medium.com/@jeffcoop9/technogeopolitial-1267cb5d3a0a
 source: medium

@@ -3,6 +3,7 @@ title: "Why Hyperscaler Outages Still Catch Us Off-Guard"
 date: 2025-11-25
 tags: [cloud, architecture, security]
 featured: 3
+summary: "Why availability zone, region and global failures are different, and what each means for your resilience plan."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7398873400061919232
 source: linkedin
 ---

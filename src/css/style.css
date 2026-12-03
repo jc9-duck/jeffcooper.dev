@@ -29,3 +29,5 @@ figcaption { color:var(--muted); font-size:.875rem; }
 .note { color:var(--muted); font-size:.875rem; border-left:3px solid var(--rule); padding-left:.75rem; margin:1rem 0; }
 
 .tags .count { color: var(--muted, #888); font-size: .85em; }
+
+.posts .summary { color: var(--muted, #888); font-size: .9em; }

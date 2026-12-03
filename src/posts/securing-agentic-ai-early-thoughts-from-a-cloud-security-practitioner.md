@@ -3,6 +3,7 @@ title: "Securing Agentic AI: Early Thoughts from a Cloud Security Practitioner"
 date: 2025-08-26
 tags: [ai, security, cloud]
 featured: 6
+summary: "Where IAM, Zero Trust and attack surface management stop being enough for agents, and what decentralized identity might add."
 canonical_url: https://www.linkedin.com/pulse/securing-agentic-ai-early-thoughts-from-cloud-jeff-cooper--s4x7c
 source: linkedin
 ---

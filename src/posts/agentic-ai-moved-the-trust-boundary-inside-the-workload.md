@@ -3,6 +3,7 @@ title: "Agentic AI Moved the Trust Boundary Inside the Workload"
 date: 2026-11-20
 tags: [ai, security, cloud]
 featured: 5
+summary: "Workload security has always moved the trust boundary, and agents now put it inside the workload itself."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7529573419911319553
 source: linkedin
 ---

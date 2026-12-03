@@ -17,6 +17,7 @@ Input: the post body (pasted or a file path), plus optionally a title, date, ori
    date: <YYYY-MM-DD>
    tags: [<1-3 from the list below>]
    featured: <n>   # optional; only if the author wants it in Selected work. n = its position on the homepage list
+   summary: "<one line shown under the title in Selected work>"   # add with featured
    canonical_url: <url>   # reposts only
    source: <medium|linkedin>  # reposts only
    ---
