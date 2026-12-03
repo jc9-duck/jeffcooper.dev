@@ -6,6 +6,14 @@ layout: base.njk
 <p>I write about security in cloud, hybrid, and AI systems, and about where technology meets geopolitics and ethics. I also volunteer and mentor with NPower and The Knowledge House.</p>
 <p><a href="https://github.com/jc9-duck">GitHub</a> · <a href="https://www.linkedin.com/in/jeffreywcooper/">LinkedIn</a></p>
 
+<h2 id="selected">Selected work</h2>
+<p>A good place to start: security architecture, Zero Trust, AI security, and technogeopolitics.</p>
+<ul class="posts">
+{% for post in collections.posts | featured %}
+  <li><time>{{ post.date | isoDate }}</time> <a href="{{ post.url }}">{{ post.data.title }}</a></li>
+{% endfor %}
+</ul>
+
 <h2 id="blog">Latest blog posts</h2>
 <ul class="posts">
 {% for post in collections.posts | head(5) %}

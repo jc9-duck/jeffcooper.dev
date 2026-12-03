@@ -24,6 +24,8 @@ export default function (eleventyConfig) {
     Object.entries(cols).filter(([k]) => !["all", "posts"].includes(k))
       .map(([name, items]) => ({ name, count: items.length }))
       .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)));
+  eleventyConfig.addFilter("featured", (arr) =>
+    arr.filter((p) => p.data.featured).sort((a, b) => a.data.featured - b.data.featured));
   eleventyConfig.addFilter("head", (arr, n) => arr.slice(0, n));
   return { dir: { input: "src", output: "_site" } };
 }

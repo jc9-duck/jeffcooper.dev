@@ -2,6 +2,7 @@
 title: "Why Hyperscaler Outages Still Catch Us Off-Guard"
 date: 2025-11-25
 tags: [cloud, architecture, security]
+featured: 3
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7398873400061919232
 source: linkedin
 ---
