@@ -2,6 +2,7 @@
 title: "My recertification experience on AWS DevOps Engineer Pro exam"
 date: 2026-01-15
 tags: [cloud, learning]
+summary: "What recertifying on the AWS DevOps Engineer Professional exam was like, with study tips and a candid take on who the cert is for."
 canonical_url: https://www.linkedin.com/pulse/my-recertification-experience-aws-devops-engineer-pro-jeff-cooper--nhtec
 source: linkedin
 ---

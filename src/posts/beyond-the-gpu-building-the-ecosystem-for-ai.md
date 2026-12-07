@@ -2,6 +2,7 @@
 title: "Beyond the GPU: Building the Ecosystem for AI"
 date: 2025-07-10
 tags: [ai, architecture]
+summary: "Why power, cooling, facilities and networking, not just chips, will decide who can scale AI."
 canonical_url: https://www.linkedin.com/pulse/beyond-gpu-building-ecosystem-ai-jeff-cooper-whnyc
 source: linkedin
 ---

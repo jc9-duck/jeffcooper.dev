@@ -2,6 +2,7 @@
 title: "Coding Character-by-Character Is Dead"
 date: 2026-03-18
 tags: [ai]
+summary: "Why hand-coding is giving way to building with AI, and what it means for developers and non-developers alike."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7440168796440662016
 source: linkedin
 ---

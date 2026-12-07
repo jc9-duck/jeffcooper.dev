@@ -2,6 +2,7 @@
 title: "Is Meta having its Big Tobacco moment?"
 date: 2026-07-16
 tags: [surveillance, technogeopolitical]
+summary: "How Meta's record of denials and internal documents echoes the tobacco industry's path to the $206 billion settlement."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7483615714608840704
 source: linkedin
 ---

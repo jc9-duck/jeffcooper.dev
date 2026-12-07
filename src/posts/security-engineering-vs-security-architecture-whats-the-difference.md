@@ -2,6 +2,7 @@
 title: "Security Engineering vs. Security Architecture: What's the Difference?"
 date: 2025-05-02
 tags: [security, architecture]
+summary: "Security engineering versus architecture, illustrated by protecting a web API: building the wall versus planning the city."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7324136872090238976
 source: linkedin
 ---

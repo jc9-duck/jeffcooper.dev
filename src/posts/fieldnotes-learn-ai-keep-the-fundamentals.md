@@ -2,6 +2,7 @@
 title: "Fieldnotes: Learn AI, Keep the Fundamentals"
 date: 2026-12-01
 tags: [ai, learning]
+summary: "Why learning AI doesn't mean skipping Linux, networking and security, which matter more as agents connect to data and APIs."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7533543125500284929
 source: linkedin
 ---

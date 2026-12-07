@@ -2,6 +2,7 @@
 title: "Win-Lose or Lose-Lose? The US and China"
 date: 2025-09-18
 tags: [technogeopolitical]
+summary: "Takeaways from a conversation on China's economy and why US-China win-lose thinking could be lose-lose."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7374460939359899648
 source: linkedin
 ---

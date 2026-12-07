@@ -2,6 +2,7 @@
 title: "Dr. ChatGPT Will See You Now"
 date: 2025-08-10
 tags: [ai]
+summary: "What it was like when both my doctor and I used the same AI, and why providers should use AI as a second opinion."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7360313821380427776
 source: linkedin
 ---

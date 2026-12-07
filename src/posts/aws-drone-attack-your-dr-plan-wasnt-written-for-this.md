@@ -2,6 +2,7 @@
 title: "AWS drone attack - your DR plan wasn't written for this"
 date: 2026-03-06
 tags: [cloud, security, architecture]
+summary: "After drone strikes on AWS data centers in the Middle East, why disaster recovery plans built for outages and storms need rethinking."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7435741895206584320
 source: linkedin
 ---

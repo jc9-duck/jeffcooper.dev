@@ -2,6 +2,7 @@
 title: "\"It's Just a Company, Not the Government\" - About That..."
 date: 2026-03-28
 tags: [surveillance, technogeopolitical]
+summary: "Why \"it's just a company, not the government\" no longer holds when the FBI says it buys commercially available data, including location data."
 canonical_url: https://www.linkedin.com/pulse/its-just-company-government-jeff-cooper-gvj9c
 source: linkedin
 ---

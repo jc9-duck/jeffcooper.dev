@@ -2,6 +2,7 @@
 title: "Expanded Multi-Cloud Complexity"
 date: 2025-10-23
 tags: [cloud, architecture]
+summary: "What multi-cloud really takes to build and operate, using the ASPEC framework and the lessons of the us-east-1 outage."
 canonical_url: https://www.linkedin.com/pulse/expanded-multi-cloud-complexity-post-jeff-cooper--12kgc
 source: linkedin
 ---

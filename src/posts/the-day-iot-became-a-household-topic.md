@@ -2,6 +2,7 @@
 title: "The Day IoT Became a Household Topic"
 date: 2016-10-22
 tags: [security]
+summary: "How the October 2016 IoT-driven attacks that took down major Internet sites finally made device security a mainstream concern."
 canonical_url: https://www.linkedin.com/pulse/day-iot-became-household-topic-jeff-cooper
 source: linkedin
 ---

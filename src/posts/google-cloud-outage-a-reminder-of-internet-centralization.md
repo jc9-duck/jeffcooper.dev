@@ -2,6 +2,7 @@
 title: "Google Cloud Outage: A Reminder of Internet Centralization"
 date: 2025-06-14
 tags: [cloud, architecture, security]
+summary: "What the Google Cloud outage showed about how much of the internet depends on a few providers, and why DNS, routing and zones matter."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7339499878957387776
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "California Starts Taxing SaaS on January 1, 2027"
 date: 2026-12-03
 tags: [cloud]
+summary: "What California's new sales tax on SaaS and prewritten software means for subscriptions starting January 1, 2027, and how to prepare."
 description: "California residents and businesses: your software subscriptions are about to get a new line item."
 ---
 California residents and businesses: your software subscriptions are about to get a new line item.

@@ -2,6 +2,7 @@
 title: "Biochemistry. Algorithms. Surveillance Capitalism."
 date: 2026-02-21
 tags: [surveillance]
+summary: "How Harari and Zuboff reach the same conclusion that people have become raw material, and the phases of surveillance capitalism that got us here."
 canonical_url: https://www.linkedin.com/pulse/biochemistry-algorithms-surveillance-capitalism-jeff-cooper--cxigc
 source: linkedin
 ---

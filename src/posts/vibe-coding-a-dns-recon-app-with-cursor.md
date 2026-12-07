@@ -2,6 +2,7 @@
 title: "Vibe-coding a DNS recon app with Cursor"
 date: 2026-02-10
 tags: [ai, security]
+summary: "Building a DNS recon app with Cursor in hours, with tabular, graph and map views and an MCP server for natural-language control."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7427022433569665027
 source: linkedin
 ---

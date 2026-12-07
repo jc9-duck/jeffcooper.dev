@@ -2,6 +2,7 @@
 title: "AI Security: The OWASP Gen AI Security Project"
 date: 2025-12-15
 tags: [ai, security]
+summary: "Which security fundamentals carry over to generative AI, such as untrusted input and least privilege, and which need new guardrails."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7406370109205733376
 source: linkedin
 ---

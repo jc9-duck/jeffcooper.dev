@@ -2,6 +2,7 @@
 title: "My Experience with Generative AI, in One Screenshot"
 date: 2025-07-26
 tags: [ai, architecture]
+summary: "Why generative AI tools confidently say a change will work when it won't, and why to dry-run and simulate changes before deploying."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7354871421350670336
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "Technogeopolitical: The Middle East"
 date: 2024-10-06
 tags: [technogeopolitical]
+summary: "How geopolitical events change traffic routing in SASE and secure web gateway designs, and what architects need to plan for."
 description: "Last week, I discussed the challenges of developing a global solution involving access to and from China. Today, I want to dive into the…"
 canonical_url: https://medium.com/@jeffcoop9/technogeopolitical-the-middle-east-5b32a598baf5
 source: medium

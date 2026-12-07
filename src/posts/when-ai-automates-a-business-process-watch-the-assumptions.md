@@ -2,6 +2,7 @@
 title: "When AI Automates a Business Process, Watch the Assumptions"
 date: 2026-08-12
 tags: [ai]
+summary: "Why AI fills documentation gaps with plausible assumptions, and why a first pass should be treated as a draft to test."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7493420336437415936
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "Public vs Private vs Hybrid: Not All Clouds Are Created Equal (Part 1)"
 date: 2025-08-07
 tags: [cloud, security, architecture]
+summary: "The tradeoffs of public, private and hybrid cloud on cost, control and complexity, and when each makes sense."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7359245395161452544
 source: linkedin
 ---

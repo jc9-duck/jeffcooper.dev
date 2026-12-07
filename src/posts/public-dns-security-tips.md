@@ -2,6 +2,7 @@
 title: "Public DNS Security Tips"
 date: 2025-05-13
 tags: [security, cloud]
+summary: "Why public DNS reveals your infrastructure to attackers, and best practices for naming, cleanup, monitoring and separating internal from external zones."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7328166124833910785
 source: linkedin
 ---

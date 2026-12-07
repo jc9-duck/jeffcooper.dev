@@ -2,6 +2,7 @@
 title: "The CEOs and Governors Who Agreed on AI"
 date: 2026-09-15
 tags: [technogeopolitical, ai, security]
+summary: "What it means that AI CEOs and governors of both parties called for federal AI guardrails in the same week."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7505639328786870274
 source: linkedin
 ---

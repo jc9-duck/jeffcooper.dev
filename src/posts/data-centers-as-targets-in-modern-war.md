@@ -2,6 +2,7 @@
 title: "Data Centers as Targets in Modern War"
 date: 2026-10-13
 tags: [cloud, technogeopolitical, architecture]
+summary: "Why drone strikes on data centers in Russia and the Gulf mean cloud architects must plan for an entire region disappearing."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7515805258061885440
 source: linkedin
 ---

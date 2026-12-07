@@ -2,6 +2,7 @@
 title: "Are We Repeating GM's Robotics Mistake, This Time with AI?"
 date: 2025-11-13
 tags: [ai]
+summary: "How GM's 1980s \"automate everything\" robotics failure parallels today's \"AI everything\" push, and why surgical use cases win."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7394753193009856513
 source: linkedin
 ---

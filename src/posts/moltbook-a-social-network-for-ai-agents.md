@@ -2,6 +2,7 @@
 title: "Moltbook: A Social Network for AI Agents"
 date: 2026-02-01
 tags: [ai]
+summary: "What an agent-only social network reveals about autonomous AI behavior, and why you should keep real systems away from it."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7423758151985909761
 source: linkedin
 ---

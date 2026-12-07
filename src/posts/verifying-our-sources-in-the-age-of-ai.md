@@ -2,6 +2,7 @@
 title: "Verifying Our Sources in the Age of AI"
 date: 2025-06-02
 tags: [ai]
+summary: "Why curated, algorithm-shaped information makes it more important to question sources and uncover our own biases."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7335165558264385536
 source: linkedin
 ---

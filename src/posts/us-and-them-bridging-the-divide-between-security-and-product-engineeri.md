@@ -2,6 +2,7 @@
 title: "Us and Them: Bridging the Divide Between Security and Product Engineering"
 date: 2025-07-17
 tags: [security]
+summary: "What moving from a security team to a product engineering team taught me about the \"us and them\" gap and how to close it."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7351669738852270081
 source: linkedin
 ---

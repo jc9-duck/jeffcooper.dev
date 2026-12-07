@@ -2,6 +2,7 @@
 title: "A Primer on Model Context Protocol (MCP) Servers"
 date: 2025-12-09
 tags: [ai]
+summary: "Early thoughts on MCP security, connecting familiar Zero Trust identity patterns like delegation to this new protocol."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7403960427346653184
 source: linkedin
 ---

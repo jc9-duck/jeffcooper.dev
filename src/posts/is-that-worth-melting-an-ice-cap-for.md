@@ -2,6 +2,7 @@
 title: "Is That Worth Melting an Ice Cap For?"
 date: 2025-07-14
 tags: [ai, cloud]
+summary: "The energy and carbon cost of AI, how blockchain faced the same problem, and whether infrastructure innovation can make AI sustainable."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7350520310237999105
 source: linkedin
 ---

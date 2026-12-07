@@ -32,4 +32,4 @@ figcaption { color:var(--muted); font-size:.875rem; }
 
 .posts .summary { display:block; color:var(--muted); font-size:.9em; margin-top:.15rem; }
 ul.posts li > div { min-width:0; }
-ul.posts.featured li { margin:.9rem 0; }
+ul.posts li { margin:.9rem 0; }

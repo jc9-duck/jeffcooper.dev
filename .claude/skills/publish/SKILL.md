@@ -16,13 +16,14 @@ Input: the post body (pasted or a file path), plus optionally a title, date, ori
    title: <title>
    date: <YYYY-MM-DD>
    tags: [<1-3 from the list below>]
+   summary: "<one plain sentence; required for every post>"
    featured: <n>   # optional; only if the author wants it in Selected work. n = its position on the homepage list
-   summary: "<one line shown under the title in Selected work>"   # add with featured
    canonical_url: <url>   # reposts only
    source: <medium|linkedin>  # reposts only
    ---
    <body as markdown>
    ```
+   Summary: every post needs a `summary:`, one plain sentence (under ~160 characters) saying what the post argues or explains, like "Why X happens and what to do about it." Draft it from the post, show it to the author with the title and tags, and use their edit if they give one. It appears under the title on the blog and tag pages and in link previews. Never publish without one.
    Tags: choose 1–3 from the existing set only: security, cloud, ai, architecture, blockchain, surveillance, technogeopolitical, learning. Don't invent new tags; if nothing fits, ask. Check `ls _site/tags` or the blog page for the current set.
    Keep the body as the author wrote it. Don't rewrite content. Convert any HTML to markdown.
 4. Assets (images, PDFs, slide decks): copy each into `src/img/<slug>/` (kebab-case filenames) and reference as `/img/<slug>/<file>`.

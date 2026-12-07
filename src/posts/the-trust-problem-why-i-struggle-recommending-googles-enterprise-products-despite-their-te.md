@@ -2,6 +2,7 @@
 title: "The Trust Problem: Why I Struggle Recommending Google's Enterprise Products Despite Their Technical Excellence"
 date: 2026-03-14
 tags: [cloud, security]
+summary: "Why technical excellence isn't enough for me to recommend Google's enterprise products when the trust foundation isn't there."
 canonical_url: https://www.linkedin.com/pulse/trust-problem-why-i-struggle-recommending-googles-jeff-cooper--hcnic
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "When technology, geopolitics, and ethics collide"
 date: 2025-09-27
 tags: [technogeopolitical, surveillance, security]
+summary: "What Microsoft blocking an Israeli intelligence unit from Azure shows about where companies draw the line between security and mass surveillance."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7377708324986769408
 source: linkedin
 ---

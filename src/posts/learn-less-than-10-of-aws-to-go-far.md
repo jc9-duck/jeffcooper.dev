@@ -2,6 +2,7 @@
 title: "Learn Less Than 10% of AWS to Go Far"
 date: 2026-03-12
 tags: [cloud, learning, architecture]
+summary: "The 18 AWS services to learn first, from VPC and EC2 to S3 and IAM, out of more than 200."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7437868298035187712
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "Are you over-modularizing your infrastructure?"
 date: 2025-06-03
 tags: [architecture, security]
+summary: "How splitting Infrastructure as Code into too many modules can decouple linked resources and leave orphaned DNS records and security risk."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7335705098519498752
 source: linkedin
 ---

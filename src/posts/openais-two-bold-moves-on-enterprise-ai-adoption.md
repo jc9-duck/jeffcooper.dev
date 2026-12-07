@@ -2,6 +2,7 @@
 title: "OpenAI's Two Bold Moves on Enterprise AI Adoption"
 date: 2025-08-06
 tags: [ai, cloud]
+summary: "What OpenAI's open-weight models, now available on AWS Bedrock and SageMaker, change for enterprises already running on AWS."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7358882043688120324
 source: linkedin
 ---

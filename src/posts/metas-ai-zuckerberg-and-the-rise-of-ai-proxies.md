@@ -2,6 +2,7 @@
 title: "Meta's AI Zuckerberg and the Rise of AI Proxies"
 date: 2026-04-14
 tags: [ai]
+summary: "What AI proxies of living and dead people mean, from Meta's AI Zuckerberg to digital stand-ins that carry authority, and where to draw the line."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7449822351107743744
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "Technogeopolitical: North Korea, Iran, Russia"
 date: 2024-10-07
 tags: [technogeopolitical]
+summary: "How to design systems and controls for sanctioned or restricted countries, and what compliance and attack-surface choices follow."
 canonical_url: https://medium.com/@jeffcoop9/technogeopolitical-north-korea-iran-russia-7802805e184e
 source: medium
 ---

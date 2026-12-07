@@ -2,6 +2,7 @@
 title: "Attackers Only Need One Way In"
 date: 2026-01-08
 tags: [security]
+summary: "Why a determined attacker will eventually get in, so the goal is risk reduction and resilience, not an impenetrable fortress."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7415036069978558464
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "Security Is Always Bolted On After the Fact"
 date: 2026-04-08
 tags: [security, ai]
+summary: "Why security has been bolted on after the fact with Unix, the internet, mobile and cloud, and where agentic AI's unpaid security debt sits."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7447491186958819328
 source: linkedin
 ---

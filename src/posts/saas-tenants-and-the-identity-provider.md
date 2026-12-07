@@ -2,6 +2,7 @@
 title: "SaaS, Tenants, and the Identity Provider"
 date: 2026-10-22
 tags: [cloud, security]
+summary: "Why your identity provider secures only one of two doors into a SaaS tenant, and how to ask vendors about the other."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7519059789851541505
 source: linkedin
 ---

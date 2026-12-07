@@ -2,6 +2,7 @@
 title: "Where should you start in Cybersecurity / Cloud / Networking / IT?"
 date: 2025-10-10
 tags: [security, learning, cloud]
+summary: "The forever fundamentals to learn first in security, cloud and networking: how packets move and how to automate with Python."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7382429218065817600
 source: linkedin
 ---

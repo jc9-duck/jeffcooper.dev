@@ -2,6 +2,7 @@
 title: "Designing for Resiliency: Lessons in High Availability and Rapid Recovery"
 date: 2025-06-25
 tags: [architecture, cloud]
+summary: "Why fast detection and rapid recovery matter more than chasing every failure, with AWS Zonal Autoshift as an example."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7343488231474176000
 source: linkedin
 ---

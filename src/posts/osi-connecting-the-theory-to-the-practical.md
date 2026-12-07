@@ -2,6 +2,7 @@
 title: "OSI - Connecting the Theory to the Practical"
 date: 2023-10-24
 tags: [architecture, learning]
+summary: "How the OSI model maps to real cloud and security choices, from network versus application load balancers to API gateways."
 canonical_url: https://www.linkedin.com/pulse/osi-connecting-theory-practical-jeff-cooper-v9awf
 source: linkedin
 ---

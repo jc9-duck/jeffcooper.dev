@@ -2,6 +2,7 @@
 title: "When Technology Is in Everyone’s Hands, Accountability Becomes Possible"
 date: 2025-06-24
 tags: [ai, surveillance]
+summary: "How open-source models and cheap hardware now let ordinary citizens build tools that hold governments and police accountable."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7343311196684484627
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "Who Should Be Liable When AI Shapes Politics, Society, and Culture?"
 date: 2025-03-11
 tags: [ai]
+summary: "Whether AI creators, users or platforms should bear responsibility as AI itself starts shaping narratives and culture."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7305069956688179201
 source: linkedin
 ---

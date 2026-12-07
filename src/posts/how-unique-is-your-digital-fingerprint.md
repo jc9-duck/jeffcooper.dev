@@ -2,6 +2,7 @@
 title: "How Unique is Your Digital Fingerprint?"
 date: 2025-02-06
 tags: [surveillance]
+summary: "How browser fingerprinting tracks you without cookies, how to check your own, and steps to reduce it."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7293271957704163328
 source: linkedin
 ---

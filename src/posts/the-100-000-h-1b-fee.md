@@ -2,6 +2,7 @@
 title: "The $100,000 H-1B Fee"
 date: 2025-09-21
 tags: [technogeopolitical]
+summary: "Why the $100,000 H-1B fee is a short-term fix that risks shutting out the talent behind US technology."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7375529297069080577
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "AI Isn't Failing Organizations"
 date: 2026-06-20
 tags: [ai]
+summary: "Why organizations fail at AI for the same reason they failed at the web: not defining the problem before buying the technology."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7474103617331961857
 source: linkedin
 ---

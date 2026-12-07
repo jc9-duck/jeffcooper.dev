@@ -2,6 +2,7 @@
 title: "A Few Hesitations About Multicloud"
 date: 2025-05-06
 tags: [cloud, security]
+summary: "Why multicloud makes security harder: each provider implements the same principles differently, so complexity compounds."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7325534189636734976
 source: linkedin
 ---

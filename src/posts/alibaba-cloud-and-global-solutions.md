@@ -2,6 +2,7 @@
 title: "Alibaba Cloud and Global Solutions"
 date: 2024-09-29
 tags: [technogeopolitical, cloud]
+summary: "Why Alibaba Cloud is rarely the starting point for a global solution, given the Great Firewall and blocked global services."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7246174403971948548
 source: linkedin
 ---

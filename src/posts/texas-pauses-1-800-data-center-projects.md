@@ -2,6 +2,7 @@
 title: "Texas Pauses 1,800 Data Center Projects"
 date: 2026-08-06
 tags: [cloud]
+summary: "Why Texas pausing data center grid connections shows that power and water limits are not a partisan issue."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7491124873516208128
 source: linkedin
 ---

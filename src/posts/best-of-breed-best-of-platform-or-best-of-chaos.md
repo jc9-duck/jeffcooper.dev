@@ -2,6 +2,7 @@
 title: "Best of Breed, Best of Platform… or Best of Chaos?"
 date: 2025-12-02
 tags: [architecture, security]
+summary: "How modern architectures became sprawling meshes of tools, and how to choose between best-of-breed, platform, or a middle path."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7401662011606294528
 source: linkedin
 ---

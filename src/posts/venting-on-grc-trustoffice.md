@@ -2,6 +2,7 @@
 title: "Venting on GRC / TrustOffice"
 date: 2025-09-22
 tags: [security]
+summary: "Why repeated audits that won't accept each other's work waste time, and why attested compliance should be trusted."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7376035626665562112
 source: linkedin
 ---

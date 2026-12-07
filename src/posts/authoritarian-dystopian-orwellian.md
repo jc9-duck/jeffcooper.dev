@@ -2,6 +2,7 @@
 title: "Authoritarian. Dystopian. Orwellian"
 date: 2026-02-28
 tags: [surveillance]
+summary: "If a government forced you to carry a tracking device, we'd call it Orwellian, yet we carry phones that do the same, and AI could repeat the pattern."
 canonical_url: https://www.linkedin.com/pulse/authoritarian-dystopian-orwellian-jeff-cooper--mxlsc
 source: linkedin
 ---

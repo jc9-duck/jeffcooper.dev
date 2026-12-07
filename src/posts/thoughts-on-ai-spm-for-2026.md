@@ -2,6 +2,7 @@
 title: "Thoughts on AI-SPM for 2026"
 date: 2026-01-06
 tags: [ai, security, cloud]
+summary: "Why 2026 looks like the year AI security posture management products take off, and how to choose between extending a platform and buying best-of-breed."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7414332306884079616
 source: linkedin
 ---

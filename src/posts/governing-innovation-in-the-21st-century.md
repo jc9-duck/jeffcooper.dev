@@ -2,6 +2,7 @@
 title: "Governing Innovation in the 21st Century"
 date: 2025-01-02
 tags: [technogeopolitical]
+summary: "Why humans struggle to use powerful tools wisely, from the early internet to social media to AI, and the case for proactive governance."
 canonical_url: https://medium.com/@jeffcoop9/governing-innovation-in-the-21st-century-b60cb088d17c
 source: medium
 ---

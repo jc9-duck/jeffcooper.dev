@@ -2,6 +2,7 @@
 title: "The China and US AI Arms Race?"
 date: 2026-01-22
 tags: [ai, technogeopolitical]
+summary: "Why the framing of a China-US AI arms race may be fragile, and why the real question is which finish line matters."
 canonical_url: https://www.linkedin.com/pulse/china-us-ai-arms-race-jeff-cooper--rpt2c
 source: linkedin
 ---

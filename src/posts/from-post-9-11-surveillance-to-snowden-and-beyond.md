@@ -2,6 +2,7 @@
 title: "From Post-9/11 Surveillance to Snowden and Beyond"
 date: 2026-01-29
 tags: [surveillance, technogeopolitical]
+summary: "How post-9/11 surveillance grew from \"collect it all\" to today's monitoring of protest networks, and what guardrails should exist."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7422680419667599360
 source: linkedin
 ---

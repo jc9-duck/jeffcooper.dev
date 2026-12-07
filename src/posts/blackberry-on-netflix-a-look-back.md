@@ -2,6 +2,7 @@
 title: "BlackBerry on Netflix: A Look Back"
 date: 2026-06-29
 tags: [architecture]
+summary: "A look back at the rise and fall of BlackBerry through the Netflix film, from its engineering to its business culture."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7477210164094500864
 source: linkedin
 ---

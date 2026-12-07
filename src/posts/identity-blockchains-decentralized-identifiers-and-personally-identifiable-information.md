@@ -2,6 +2,7 @@
 title: "Identity Blockchains - Decentralized Identifiers - and Personally Identifiable Information"
 date: 2018-11-10
 tags: [blockchain, security]
+summary: "Why the claim that blockchains are bad for identity because of personal data is wrong: decentralized identifiers keep PII off the ledger."
 source: linkedin
 ---
 Really quick post...

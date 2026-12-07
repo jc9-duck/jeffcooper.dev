@@ -2,6 +2,7 @@
 title: "Tech Companies and Their Own Power Needs"
 date: 2026-02-26
 tags: [ai, cloud, technogeopolitical]
+summary: "Why power, not chips, is the real bottleneck for American AI, and what it means for tech companies to provide their own energy."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7432802188718002184
 source: linkedin
 ---

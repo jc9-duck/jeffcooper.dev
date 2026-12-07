@@ -2,6 +2,7 @@
 title: "Stopping Ransomware with Decentralization"
 date: 2024-10-12
 tags: [security, blockchain]
+summary: "Why ransomware thrives on centralized data and a single key, and how decentralization and biometric keys can address it."
 description: "News headlines frequently report the latest company being offline due to ransomware. (When I originally wrote this post in June 2024, it…"
 canonical_url: https://medium.com/@jeffcoop9/stopping-ransomware-with-decentralization-5c57d6e3a20a
 source: medium

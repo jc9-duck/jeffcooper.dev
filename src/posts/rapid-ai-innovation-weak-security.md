@@ -2,6 +2,7 @@
 title: "Rapid AI Innovation, Weak Security"
 date: 2025-07-09
 tags: [ai, security]
+summary: "Why a vulnerability in an MCP server shows AI vendors shipping fast with weak guardrails, and what both users and vendors should do."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7348771479632715779
 source: linkedin
 ---

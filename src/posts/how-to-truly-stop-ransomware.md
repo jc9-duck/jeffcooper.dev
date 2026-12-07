@@ -2,6 +2,7 @@
 title: "How to Truly Stop Ransomware"
 date: 2024-06-26
 tags: [security]
+summary: "Why ransomware works against centralized data under one key, and how decentralized storage and encryption with biometric keys could stop it."
 canonical_url: https://www.linkedin.com/pulse/how-truly-stop-ransomware-jeff-cooper-4mksc
 source: linkedin
 ---

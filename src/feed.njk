@@ -14,6 +14,8 @@ eleventyExcludeFromCollections: true
   <entry>
     <title>{{ post.data.title | escape }}</title>
     <link href="https://jeffcooper.dev{{ post.url }}"/>
+    {%- if post.data.summary %}
+    <summary>{{ post.data.summary | escape }}</summary>{% endif %}
     <updated>{{ post.date | dateToRfc3339 }}</updated>
     <id>https://jeffcooper.dev{{ post.url }}</id>
     <content type="html">{{ post.templateContent | htmlToAbsoluteUrls("https://jeffcooper.dev" + post.url) | escape }}</content>

@@ -2,6 +2,7 @@
 title: "In Brownfield IT, We’re All Historians"
 date: 2025-12-26
 tags: [architecture]
+summary: "Why GenAI tools shine in greenfield environments but struggle in brownfield IT full of undocumented systems and tribal knowledge."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7410351381670359040
 source: linkedin
 ---

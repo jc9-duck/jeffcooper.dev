@@ -2,6 +2,7 @@
 title: "Modular... to a fault?"
 date: 2025-05-16
 tags: [architecture, security]
+summary: "How over-modularizing Infrastructure as Code can decouple linked resources like a web service and its DNS entry, and the risk of orphaned records."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7329193477844414465
 source: linkedin
 ---

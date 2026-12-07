@@ -2,6 +2,7 @@
 title: "AI's Infrastructure Crunch: Scarcity, Strategy, and the Next Tech Boom"
 date: 2025-07-22
 tags: [ai, cloud]
+summary: "How AI is limited by GPUs, data centers and energy, and why OpenAI is partnering even with competitors to get capacity."
 canonical_url: https://www.linkedin.com/pulse/ais-infrastructure-crunch-scarcity-strategy-next-tech-jeff-cooper-ukc9c
 source: linkedin
 ---

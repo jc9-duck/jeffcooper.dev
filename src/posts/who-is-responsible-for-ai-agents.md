@@ -2,6 +2,7 @@
 title: "Who Is Responsible for AI Agents?"
 date: 2026-02-07
 tags: [ai]
+summary: "How liability works in the physical world, why AI agents with tools and permissions blur it, and the case for PKI and verifiable delegation for agents."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7425908776517640192
 source: linkedin
 ---

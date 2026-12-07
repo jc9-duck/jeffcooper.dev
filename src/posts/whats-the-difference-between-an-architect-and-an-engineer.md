@@ -2,6 +2,7 @@
 title: "What's the Difference Between an Architect and an Engineer?"
 date: 2024-08-29
 tags: [architecture]
+summary: "The differences between architects, engineers, admins and DevOps, explained with the analogy of constructing a building."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7234959733076418562
 source: linkedin
 ---

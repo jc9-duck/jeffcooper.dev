@@ -2,6 +2,7 @@
 title: "Reflecting on Cloud Security and Scalability"
 date: 2024-12-10
 tags: [security, cloud, architecture]
+summary: "How multi-region, multi-account scaling multiplies internet gateways and public IPs, and why fixing the architecture beats hardening each piece."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7272292018976878592
 source: linkedin
 ---

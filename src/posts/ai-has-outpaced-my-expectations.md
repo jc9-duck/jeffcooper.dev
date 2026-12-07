@@ -2,6 +2,7 @@
 title: "AI Has Outpaced My Expectations"
 date: 2025-05-23
 tags: [ai]
+summary: "Reflections on how fast AI reached homes and schools, and what parents, educators and technologists should do about it."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7331705425714634755
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "America Needs a National Digital Identity Strategy"
 date: 2025-09-13
 tags: [blockchain]
+summary: "Why the US should build a decentralized, citizen-owned digital identity based on wallets, not a government registry."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7372645490896818176
 source: linkedin
 ---

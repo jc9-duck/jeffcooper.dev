@@ -2,6 +2,7 @@
 title: "A win for AI development—potentially a loss for copyright control?"
 date: 2025-06-26
 tags: [ai]
+summary: "What a ruling allowing AI to train on copyrighted material means for authors, compensation, and the cost of AI subscriptions."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7344079320853729280
 source: linkedin
 ---

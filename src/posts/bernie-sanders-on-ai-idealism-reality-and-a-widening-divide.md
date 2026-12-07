@@ -2,6 +2,7 @@
 title: "Bernie Sanders on AI: Idealism, Reality, and a Widening Divide"
 date: 2025-07-16
 tags: [ai, technogeopolitical]
+summary: "Where I agree and disagree with Bernie Sanders's views on AI, productivity gains, the 32-hour workweek and inequality."
 canonical_url: https://www.linkedin.com/pulse/bernie-sanders-ai-idealism-reality-widening-divide-jeff-cooper-ic3yc
 source: linkedin
 ---

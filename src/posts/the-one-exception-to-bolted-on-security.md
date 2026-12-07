@@ -2,6 +2,7 @@
 title: "The One Exception to Bolted-On Security"
 date: 2026-04-09
 tags: [security, architecture]
+summary: "Why Bitcoin is the rare technology that shipped with security designed in from day one, and what it would take to make that normal."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7448025456592740353
 source: linkedin
 ---

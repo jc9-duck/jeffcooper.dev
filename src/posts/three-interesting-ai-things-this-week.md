@@ -2,6 +2,7 @@
 title: "Three Interesting AI Things This Week"
 date: 2025-12-17
 tags: [ai]
+summary: "Three AI developments from the week: ChatGPT 5.2's reasoning visibility, Google's Code Wiki, and open models."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7407086323309654016
 source: linkedin
 ---

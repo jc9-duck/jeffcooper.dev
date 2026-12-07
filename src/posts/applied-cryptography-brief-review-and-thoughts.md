@@ -2,6 +2,7 @@
 title: "Applied Cryptography - brief review and thoughts"
 date: 2019-04-05
 tags: [security]
+summary: "A short review of Bruce Schneier's Applied Cryptography, and why it reads more like an accessible, witty guide than a textbook."
 canonical_url: https://www.linkedin.com/pulse/applied-cryptography-brief-review-thoughts-jeff-cooper
 source: linkedin
 ---

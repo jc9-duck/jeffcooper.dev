@@ -2,6 +2,7 @@
 title: "AWS Is Retiring the Hardest Certification Exam I've Taken"
 date: 2026-06-22
 tags: [learning, cloud, security]
+summary: "Why AWS retiring the Advanced Networking Specialty worries me, and why cloud networking knowledge isn't optional."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7474973587842666496
 source: linkedin
 ---

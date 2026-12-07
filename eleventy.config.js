@@ -3,9 +3,13 @@ import rss from "@11ty/eleventy-plugin-rss";
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(rss);
   eleventyConfig.addPassthroughCopy({ "src/css": "css", "src/img": "img", "src/CNAME": "CNAME" });
-  eleventyConfig.addCollection("posts", (api) =>
-    api.getFilteredByGlob("src/posts/*.md").sort((a, b) => b.date - a.date)
-  );
+  eleventyConfig.addCollection("posts", (api) => {
+    const posts = api.getFilteredByGlob("src/posts/*.md").sort((a, b) => b.date - a.date);
+    // Every post needs a one-sentence summary (see .claude/skills/publish).
+    const missing = posts.filter((p) => !p.data.summary).map((p) => p.inputPath);
+    if (missing.length) throw new Error(`Posts missing a summary: ${missing.join(", ")}`);
+    return posts;
+  });
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
   // Links inside a post open in a new tab so readers keep their place.
   eleventyConfig.addTransform("newTabLinks", function (content) {

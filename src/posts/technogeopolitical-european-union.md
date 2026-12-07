@@ -2,6 +2,7 @@
 title: "Technogeopolitical: European Union"
 date: 2024-10-11
 tags: [technogeopolitical]
+summary: "How GDPR affects where EU data is stored and accessed, and why a legal and compliance review matters for architecture."
 canonical_url: https://medium.com/@jeffcoop9/technogeopolitical-european-union-6f6f2e8eacad
 source: medium
 ---

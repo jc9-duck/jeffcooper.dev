@@ -2,6 +2,7 @@
 title: "Anthropic and the Pentagon"
 date: 2026-02-27
 tags: [ai, technogeopolitical]
+summary: "Why removing AI safety guardrails for military use is a risk, and what Anthropic's refusal of a Pentagon ultimatum means."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7433174997801713665
 source: linkedin
 ---

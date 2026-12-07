@@ -2,6 +2,7 @@
 title: "Googling Used to Be a Differentiator"
 date: 2026-04-15
 tags: [ai]
+summary: "Why AI is the next skill wave after web search, automation and cloud, and why getting hands-on now matters."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7450291221345878016
 source: linkedin
 ---

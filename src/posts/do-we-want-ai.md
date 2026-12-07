@@ -2,6 +2,7 @@
 title: "Do we want AI?"
 date: 2026-07-14
 tags: [ai, technogeopolitical]
+summary: "An eight-part look at whether we want AI and the buildings, power and people it depends on, starting with state data center moratoriums."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7482800809383088128
 source: linkedin
 ---

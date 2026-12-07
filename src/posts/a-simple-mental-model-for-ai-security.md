@@ -2,6 +2,7 @@
 title: "A Simple Mental Model for AI Security"
 date: 2025-12-22
 tags: [ai, security, cloud]
+summary: "A simple model for AI security built on inventory, probes and guardrails, plus how to find the AI actually in use."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7408936795708506114
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "Asking an AI Which AI to Use"
 date: 2025-12-01
 tags: [ai]
+summary: "What happened when ChatGPT recommended Claude, and how I choose between models for technical work, writing and learning."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7401294296022175744
 source: linkedin
 ---

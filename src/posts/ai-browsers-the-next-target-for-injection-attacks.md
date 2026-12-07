@@ -2,6 +2,7 @@
 title: "AI Browsers: The Next Target for Injection Attacks"
 date: 2025-10-28
 tags: [ai, security]
+summary: "Why agentic AI browsers must solve prompt injection before they are secure, and why old injection defenses don't carry over."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7388953498433929216
 source: linkedin
 ---

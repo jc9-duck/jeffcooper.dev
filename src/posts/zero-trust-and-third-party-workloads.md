@@ -2,6 +2,7 @@
 title: "Zero Trust and Third-Party Workloads"
 date: 2026-09-19
 tags: [security]
+summary: "Why Zero Trust's workload pillar breaks when third-party agentic platforms act on a user's behalf with no pre-registered identity."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7507095658365931520
 source: linkedin
 ---

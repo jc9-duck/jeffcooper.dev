@@ -2,6 +2,7 @@
 title: "The Relevance of Tools: Stained Glass and Cybersecurity"
 date: 2023-06-15
 tags: [security]
+summary: "What a stained glass class taught me about why security needs many purpose-built tools, each matched to a specific job."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7075130378084065280
 source: linkedin
 ---

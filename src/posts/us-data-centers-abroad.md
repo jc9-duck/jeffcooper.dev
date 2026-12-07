@@ -2,6 +2,7 @@
 title: "US Data Centers Abroad"
 date: 2026-11-21
 tags: [cloud, technogeopolitical]
+summary: "Why a proposed ban on US companies building data centers abroad would hurt the reach of American cloud."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7529930915985276928
 source: linkedin
 ---

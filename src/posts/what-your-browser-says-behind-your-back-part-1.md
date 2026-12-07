@@ -2,6 +2,7 @@
 title: "What Your Browser Says Behind Your Back (Part 1)"
 date: 2025-07-30
 tags: [security, surveillance]
+summary: "What a website can learn about you the moment you visit, with no cookies or login, shown through a demo site I built."
 canonical_url: https://www.linkedin.com/pulse/what-your-browser-says-behind-back-part-1-jeff-cooper-eypkc
 source: linkedin
 ---

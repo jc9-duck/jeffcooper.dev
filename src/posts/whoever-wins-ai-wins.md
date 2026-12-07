@@ -2,6 +2,7 @@
 title: "Whoever Wins AI, Wins"
 date: 2026-09-16
 tags: [ai, technogeopolitical]
+summary: "Why \"whoever wins AI wins\" lacks a defined strategy, finish line, or beneficiary, and what the US should define first."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7506003890299953152
 source: linkedin
 ---

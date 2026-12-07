@@ -2,6 +2,7 @@
 title: "Real Talk on Microsoft 365 Copilot: When It Actually Helped"
 date: 2025-06-26
 tags: [ai]
+summary: "An honest account of where Microsoft 365 Copilot Researcher saves real time and where it falls short of the demos."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7344065396091600898
 source: linkedin
 ---

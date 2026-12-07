@@ -2,6 +2,7 @@
 title: "Finding the Front Door to AI in Development"
 date: 2026-05-26
 tags: [ai, security]
+summary: "Why Cursor is my recommended starting point for developers going deeper with AI, and how to keep learning, not just watching."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7465036980431687681
 source: linkedin
 ---

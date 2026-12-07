@@ -2,6 +2,7 @@
 title: "Sonnet 5 as a Daily Driver"
 date: 2026-06-30
 tags: [ai]
+summary: "How I think about the Claude tiers, and why Sonnet 5 covers most daily use cases."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7477856564717043714
 source: linkedin
 ---

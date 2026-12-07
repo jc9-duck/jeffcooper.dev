@@ -2,6 +2,7 @@
 title: "The AI Paradigm: Implications for Employment, Innovation, and Socioeconomic Structures"
 date: 2025-01-10
 tags: [ai]
+summary: "How AI-driven job disruption differs from past globalization, and what governments and business should do about it now."
 canonical_url: https://www.linkedin.com/pulse/ai-paradigm-implications-employment-innovation-jeff-cooper-swwpc
 source: linkedin
 ---

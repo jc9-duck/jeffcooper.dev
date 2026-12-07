@@ -2,6 +2,7 @@
 title: "Wearables and Glassholes: How Surveillance Capitalism Came for Your Body"
 date: 2026-03-07
 tags: [surveillance]
+summary: "How surveillance capitalism extended from your browser to your body through wearables, and why we shouldn't treat it as inevitable."
 canonical_url: https://www.linkedin.com/pulse/wearables-glassholes-how-surveillance-capitalism-came-jeff-cooper--bifgc
 source: linkedin
 ---

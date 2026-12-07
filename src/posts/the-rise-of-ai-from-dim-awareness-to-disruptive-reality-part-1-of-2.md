@@ -2,6 +2,7 @@
 title: "The Rise of AI: From Dim Awareness to Disruptive Reality (Part 1 of 2)"
 date: 2025-02-01
 tags: [ai]
+summary: "How I went from dimly aware of AI to seeing it as a disruptive force, and how Harari's warnings look in 2025."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7291475643903393792
 source: linkedin
 ---

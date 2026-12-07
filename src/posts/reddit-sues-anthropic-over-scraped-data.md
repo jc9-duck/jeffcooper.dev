@@ -2,6 +2,7 @@
 title: "Reddit Sues Anthropic Over Scraped Data"
 date: 2025-09-04
 tags: [ai]
+summary: "What Reddit's lawsuit says about AI training data, publisher licensing deals, and whether AI pricing will look like Netflix or the cable bundle."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7369221804361486339
 source: linkedin
 ---

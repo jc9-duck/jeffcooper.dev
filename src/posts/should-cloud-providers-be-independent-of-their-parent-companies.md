@@ -2,6 +2,7 @@
 title: "Should Cloud Providers Be Independent of Their Parent Companies?"
 date: 2025-03-22
 tags: [cloud, technogeopolitical]
+summary: "Why AWS and Google Cloud should be separate from Amazon's retail and Google's advertising businesses, and the conflicts of interest involved."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7309236948471009283
 source: linkedin
 ---

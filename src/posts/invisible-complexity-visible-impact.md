@@ -2,6 +2,7 @@
 title: "Invisible Complexity, Visible Impact"
 date: 2025-07-31
 tags: [architecture, security, cloud]
+summary: "How much hidden networking complexity sits behind a simple web request, and why good abstractions let teams build faster."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7356734399083634690
 source: linkedin
 ---

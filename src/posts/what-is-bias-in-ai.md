@@ -2,6 +2,7 @@
 title: "What is bias in AI?"
 date: 2025-12-05
 tags: [ai]
+summary: "Why the most common AI bias is quiet and shows up in defaults, as in who an image generator assumes a person is."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7402725338843439105
 source: linkedin
 ---

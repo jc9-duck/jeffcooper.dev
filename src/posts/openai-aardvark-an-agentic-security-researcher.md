@@ -2,6 +2,7 @@
 title: "OpenAI Aardvark: An Agentic Security Researcher"
 date: 2025-11-04
 tags: [ai, security]
+summary: "What OpenAI's Aardvark, an agentic security researcher, could mean for AppSec teams, and why humans must still apply judgment and accountability."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7391491133794746369
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "When Distributed Systems Fail"
 date: 2025-11-20
 tags: [cloud, architecture]
+summary: "Why no vendor or platform is 100% resilient, and whether hyperscalers should slow change propagation to reduce blast radius."
 canonical_url: https://www.linkedin.com/pulse/when-distributed-systems-fail-jeff-cooper--dj0qc
 source: linkedin
 ---

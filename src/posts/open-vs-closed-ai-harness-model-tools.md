@@ -2,6 +2,7 @@
 title: "Open vs. closed AI: harness, model, and tools"
 date: 2026-12-02
 tags: [ai]
+summary: "Why \"open versus closed\" AI covers three parts, the harness, model and tools, not just the model."
 canonical_url: https://www.linkedin.com/feed/update/urn:li:activity:7533929987075141633/
 source: linkedin
 ---

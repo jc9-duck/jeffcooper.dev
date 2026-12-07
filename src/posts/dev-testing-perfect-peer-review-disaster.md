@@ -2,6 +2,7 @@
 title: "Dev Testing: Perfect. Peer Review: Disaster."
 date: 2026-04-20
 tags: [ai]
+summary: "Why AI skills that worked for their authors failed with a peer, and how nondeterministic agentic workflows need different handling than forms and picklists."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7451845510073851904
 source: linkedin
 ---

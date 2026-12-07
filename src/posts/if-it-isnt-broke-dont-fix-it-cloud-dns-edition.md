@@ -2,6 +2,7 @@
 title: "If It Isn't Broke, Don’t Fix It: Cloud DNS Edition"
 date: 2025-11-17
 tags: [security, cloud]
+summary: "A practical primer on how AWS and Google Cloud implement DNS differently, and why standardizing across them makes things worse."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7396218577621544960
 source: linkedin
 ---

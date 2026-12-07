@@ -2,6 +2,7 @@
 title: "Who Wins the AI Revolution?"
 date: 2025-06-24
 tags: [ai]
+summary: "Why history suggests AI will widen the gap between tech-enabled and disconnected populations unless it is built intentionally for everyone."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7343279526862381057
 source: linkedin
 ---

@@ -2,6 +2,7 @@
 title: "Know Thyself. Cloud Security Edition"
 date: 2025-11-19
 tags: [cloud, security]
+summary: "Why knowing your own environment cold, from IPs to services, is the fastest way to triage and respond to a cloud security incident."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7396708099924885504
 source: linkedin
 ---

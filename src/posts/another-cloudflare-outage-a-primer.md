@@ -2,6 +2,7 @@
 title: "Another Cloudflare Outage: A Primer"
 date: 2025-11-18
 tags: [cloud, security, architecture]
+summary: "A primer on what a CDN does, why a Cloudflare outage takes much of the internet down, and the cost of single-vendor dependency."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7396564312372305920
 source: linkedin
 ---

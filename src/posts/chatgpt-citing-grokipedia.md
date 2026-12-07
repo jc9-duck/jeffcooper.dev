@@ -2,6 +2,7 @@
 title: "ChatGPT Citing Grokipedia"
 date: 2026-01-27
 tags: [ai]
+summary: "Why AI citing low-trust sources like Grokipedia matters, and how provenance and source allowlists protect against AI learning from AI."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7421948701750800384
 source: linkedin
 ---

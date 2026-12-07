@@ -2,6 +2,7 @@
 title: "The AWS us-east-1 Outage"
 date: 2025-10-20
 tags: [cloud, architecture]
+summary: "What the AWS us-east-1 outage does and doesn't show about resilience, multi-region design, and the risk of concentrating on one provider."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7386144626467954688
 source: linkedin
 ---

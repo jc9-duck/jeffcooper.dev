@@ -2,6 +2,7 @@
 title: "The URL in Your Browser Is Not the Whole Application"
 date: 2026-10-30
 tags: [security, architecture]
+summary: "Why policies by hostname miss the CDN, API and third-party domains behind an app, and how to map them first."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7521954664494444544
 source: linkedin
 ---

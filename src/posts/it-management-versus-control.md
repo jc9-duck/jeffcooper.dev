@@ -2,6 +2,7 @@
 title: "IT \"Management\" versus \"Control\""
 date: 2016-07-01
 tags: [security, architecture]
+summary: "Why IT can apply technical controls but cannot control the unpredictable user, and what that means for how IT leaders should think about managing risk."
 source: linkedin
 ---
 I often hear IT Leaders using the word "control" in their conversations. "I need to control this...we need to control that". I have come to find this as an immense personal peeve because there is very little IT actually "controls".

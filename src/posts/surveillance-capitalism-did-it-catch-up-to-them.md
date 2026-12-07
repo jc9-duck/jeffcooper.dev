@@ -2,6 +2,7 @@
 title: "Surveillance Capitalism: Did It Catch Up to Them?"
 date: 2026-04-04
 tags: [surveillance]
+summary: "What jury verdicts against Meta and YouTube for harming young users may mean for surveillance capitalism."
 canonical_url: https://www.linkedin.com/pulse/surveillance-capitalism-did-catch-up-them-jeff-cooper-sn0lc
 source: linkedin
 ---

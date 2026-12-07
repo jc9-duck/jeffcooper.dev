@@ -2,6 +2,7 @@
 title: "Blockchain Interoperability…or lack thereof"
 date: 2018-08-19
 tags: [blockchain, architecture]
+summary: "Why today's blockchains are not interoperable, and why a few interoperable platforms, not one, are what wide adoption needs."
 description: "I’ve been asking the question, “Are blockchains interoperable?”, and come to the conclusion that today, no they are not. I recently read…"
 canonical_url: https://medium.com/@jeffcoop9/blockchain-interoperability-or-lack-thereof-d6ed8db9833
 source: medium

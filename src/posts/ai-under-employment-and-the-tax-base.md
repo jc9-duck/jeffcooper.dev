@@ -2,6 +2,7 @@
 title: "AI, Under-employment, and the Tax Base"
 date: 2026-05-27
 tags: [ai]
+summary: "How AI-driven underemployment erodes the payroll tax base funding Social Security and Medicare, even when headline employment looks fine."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7465488176632139777
 source: linkedin
 ---

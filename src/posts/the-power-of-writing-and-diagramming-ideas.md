@@ -2,6 +2,7 @@
 title: "The Power of Writing and Diagramming Ideas"
 date: 2025-03-19
 tags: [architecture]
+summary: "Why committing a design or idea to paper and a diagram speeds up feedback, clarity and alignment."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7308162494701682690
 source: linkedin
 ---

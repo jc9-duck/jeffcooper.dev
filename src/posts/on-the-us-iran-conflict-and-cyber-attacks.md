@@ -2,6 +2,7 @@
 title: "On the US-Iran Conflict and Cyber Attacks"
 date: 2026-05-04
 tags: [security, technogeopolitical, ai]
+summary: "Takeaways from a media interview on the US-Iran conflict, AI favoring attackers, and credentials as the front door."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7457079938253381633
 source: linkedin
 ---

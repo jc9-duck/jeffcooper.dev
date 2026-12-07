@@ -2,6 +2,7 @@
 title: "Learning Hacks"
 date: 2019-04-17
 tags: [learning]
+summary: "Practical ways to make time for continuous learning in technology, where what you learned last year may already be obsolete."
 canonical_url: https://www.linkedin.com/pulse/learning-hacks-jeff-cooper
 source: linkedin
 ---

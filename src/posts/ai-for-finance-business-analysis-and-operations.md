@@ -2,6 +2,7 @@
 title: "AI for Finance, Business Analysis, and Operations"
 date: 2026-06-02
 tags: [ai, cloud]
+summary: "Why AI cost governance, tokens per watt and efficient token use will need finance and operations people, not just engineers."
 canonical_url: https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7467590330767286273
 source: linkedin
 ---
